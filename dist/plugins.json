@@ -92,9 +92,19 @@
       "version": "0.0.7"
     },
     {
+      "name": "书音FM",
+      "url": "https://gitee.com/kevinr/tvbox/raw/master/musicfree/plugins/shuyinfm.js",
+      "version": "0.3.6"
+    },
+    {
       "name": "5sing",
       "url": "https://gitee.com/kevinr/tvbox/raw/master/musicfree/plugins/5sing.js",
       "version": "0.0.3"
+    },
+    {
+      "name": "好听轻音乐",
+      "url": "https://gitee.com/kevinr/tvbox/raw/master/musicfree/plugins/htqyy.js",
+      "version": "0.1.0"
     },
     {
       "name": "小芸音乐",
@@ -117,6 +127,11 @@
       "version": "0.0.4"
     },
     {
+      "name": "小蜜音乐",
+      "url": "https://gitee.com/kevinr/tvbox/raw/master/musicfree/plugins/xiaomi.js",
+      "version": "0.0.4"
+    },
+    {
       "name": "千千音乐",
       "url": "http://adad23u.appinstall.life/dist/qianqian/index.js",
       "version": "0.1.1"
@@ -130,6 +145,11 @@
       "name": "喜马拉雅",
       "url": "http://adad23u.appinstall.life/dist/xmly/index.js",
       "version": "0.1.20"
+    },
+    {
+      "name": "酷狗",
+      "url": "https://gitee.com/kevinr/tvbox/raw/master/musicfree/plugins/kugou.js",
+      "version": "0.1.4"
     },
     {
       "name": "全民K歌",
